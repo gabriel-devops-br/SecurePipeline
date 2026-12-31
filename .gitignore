@@ -15,3 +15,4 @@ gitleaks_*.tar.gz
 
 # Arquivos temporários
 *.log
+Dockerfile.backup
