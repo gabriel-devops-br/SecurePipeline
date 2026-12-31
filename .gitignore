@@ -1,0 +1,17 @@
+# Ambiente Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Variáveis e arquivos secretos
+.env
+.env.*
+!.env.example
+
+# Instalação local do Gitleaks
+gitleaks
+gitleaks_*.tar.gz
+
+# Arquivos temporários
+*.log
